@@ -1,0 +1,9 @@
+mkdir netlify-auth-demo
+cd netlify-auth-demo
+git init
+# create files (index.html etc), then:
+git add .
+git commit -m "Initial site"
+# Create an empty repo on GitHub and push:
+git remote add origin git@github.com:yourname/netlify-auth-demo.git
+git push -u origin main
